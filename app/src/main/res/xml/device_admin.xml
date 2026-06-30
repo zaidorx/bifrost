@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Minimal device-admin policy declaration required for the app to be set
+     as device owner (silent APK updates on kiosks). No active policies are
+     needed for silent install; an empty policy set is valid. -->
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+    </uses-policies>
+</device-admin>

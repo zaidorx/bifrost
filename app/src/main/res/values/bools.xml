@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Gate the CompanionService component on API 31+ only. The class
+         extends CompanionDeviceService which was added in API 31. On older
+         devices the component is disabled so the system doesn't try to load
+         a class whose parent type doesn't exist. -->
+    <bool name="companion_service_enabled">false</bool>
+</resources>
